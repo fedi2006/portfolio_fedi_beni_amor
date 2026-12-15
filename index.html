@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fedi Beni Amor — Étudiant DSI, recherche de stage</title>
+  <meta name="description" content="Portfolio de Fedi Beni Amor, étudiant en 2ème année DSI à l'ISET de Béja, à la recherche d'un stage en développement web et logiciel à Tunis et Ariana.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ========== NAVIGATION (fixe) ========== -->
+<header class="nav">
+  <a href="#accueil" class="logo">Fedi<span>.</span></a>
+  <button class="burger" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  <nav class="menu" id="menu">
+    <a href="#a-propos">À propos</a>
+    <a href="#competences">Compétences</a>
+    <a href="#projets">Projets</a>
+    <a href="#formation">Formation</a>
+    <a href="#contact" class="btn btn-sm">Me contacter</a>
+  </nav>
+</header>
+
+<main>
+<!-- ========== ACCUEIL ========== -->
+<section id="accueil" class="hero">
+  <div class="container hero-grid">
+    <div>
+      <p class="badge">Disponible pour un stage · Tunis &amp; Ariana</p>
+      <h1>Fedi Beni Amor</h1>
+      <p class="hero-role">Étudiant en développement des systèmes d'information</p>
+      <p class="hero-text">Je cherche un stage de perfectionnement en développement web et logiciel pour mettre mes compétences en pratique au sein d'une équipe.</p>
+      <div class="actions">
+        <!-- Placez votre CV dans le dossier du projet sous le nom « cv.pdf » -->
+        <a href="CV__Fedi_Beni_Amor.pdf" class="btn" download="CV-Fedi-Beni-Amor.pdf">Télécharger mon CV</a>
+        <a href="#contact" class="btn btn-outline">Me contacter</a>
+      </div>
+    </div>
+    <!-- Carte « terminal » : élément visuel principal -->
+    <div class="terminal" aria-hidden="true">
+      <div class="terminal-bar"><i></i><i></i><i></i></div>
+      <pre><span class="c">// profil.js</span>
+<span class="k">const</span> fedi = {
+  formation: <span class="s">"DSI — ISET de Béja"</span>,
+  niveau: <span class="s">"2ème année"</span>,
+  web: [<span class="s">"HTML"</span>, <span class="s">"CSS"</span>, <span class="s">"JavaScript"</span>, <span class="s">"Angular"</span>],
+  recherche: <span class="s">"Stage en développement"</span>,
+  lieu: [<span class="s">"Tunis"</span>, <span class="s">"Ariana"</span>]
+};<span class="cursor"></span></pre>
+    </div>
+  </div>
+</section>
+
+<!-- ========== À PROPOS ========== -->
+<section id="a-propos" class="section">
+  <div class="container narrow reveal">
+    <h2>À propos</h2>
+    <p>Je suis étudiant en 2ème année Développement des Systèmes d'Information à l'ISET de Béja, en Tunisie. Ma formation m'a permis de travailler sur des applications web, de la programmation orientée objet et de la conception de bases de données.</p>
+    <p>Je recherche un stage de perfectionnement en développement web et logiciel, de préférence à Tunis ou à Ariana. Je veux progresser auprès de professionnels, apprendre les méthodes de travail en entreprise et contribuer à de vrais projets.</p>
+    <!-- MODIFIABLE : ajoutez ici une phrase personnelle (centres d'intérêt, langues, etc.) -->
+  </div>
+</section>
+
+<!-- ========== COMPÉTENCES ========== -->
+<section id="competences" class="section alt">
+  <div class="container">
+    <h2 class="reveal">Compétences</h2>
+    <div class="grid skills">
+      <article class="card reveal">
+        <h3>Développement web</h3>
+        <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Angular</li></ul>
+      </article>
+      <article class="card reveal">
+        <h3>Programmation</h3>
+        <ul class="tags"><li>C</li><li>Java</li><li>Python</li><li>PHP</li></ul>
+      </article>
+      <article class="card reveal">
+        <h3>Bases de données</h3>
+        <ul class="tags"><li>SQL</li><li>MySQL</li></ul>
+      </article>
+      <article class="card reveal">
+        <h3>Conception</h3>
+        <ul class="tags"><li>UML</li><li>Algorithmique</li></ul>
+      </article>
+      <article class="card reveal">
+        <h3>Outils</h3>
+        <ul class="tags"><li>Git</li><li>GitHub</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ========== PROJETS ========== -->
+<section id="projets" class="section">
+  <div class="container">
+    <h2 class="reveal">Projets académiques</h2>
+    <!--
+      MODIFIABLE : pour chaque projet, remplacez le bloc .shot par
+      <img src="images/nom.png" alt="Capture du projet"> et mettez votre lien GitHub dans href="#".
+    -->
+    <div class="grid projects">
+    <article class="card project reveal">
+        <h3>Gestion des produits avec Angular</h3>
+        <p>Application web de gestion de produits : opérations CRUD, découpage en composants, services et navigation avec le routing d'Angular.</p>
+        <ul class="tags"><li>Angular</li><li>TypeScript</li><li>Routing</li></ul>
+    </article>
+
+    <article class="card project reveal">
+        <h3>Gestion des notes des étudiants</h3>
+        <p>Application PHP/MySQL pour gérer les étudiants, les matières, les examens et les notes.</p>
+        <ul class="tags"><li>PHP</li><li>MySQL</li><li>SQL</li></ul>
+    </article>
+    
+    <article class="card project reveal">
+        <h3>Gestion du personnel en Java</h3>
+        <p>Application de gestion du personnel appliquant la programmation orientée objet : héritage et classes abstraites.</p>
+        <ul class="tags"><li>Java</li><li>POO</li></ul>
+    </article>
+
+    <article class="card project reveal">
+        <h3>Projet Poste Tunisienne</h3>
+        <p>Projet académique de présentation et d'étude du système d'information de la Poste Tunisienne.</p>
+        <ul class="tags"><li>Système d'information</li><li>UML</li></ul>
+    </article>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FORMATION ========== -->
+<section id="formation" class="section alt">
+  <div class="container narrow">
+    <h2 class="reveal">Formation</h2>
+    <div class="timeline">
+      <div class="step reveal">
+        <h3>Développement des Systèmes d'Information (DSI) — 2ème année</h3>
+        <p class="meta">ISET de Béja, Tunisie</p>
+        <p>Formation en développement web et logiciel, bases de données, conception UML et algorithmique.</p>
+      </div>
+      <!-- MODIFIABLE : ajoutez ici votre formation précédente (baccalauréat, 1ère année, années) -->
+    </div>
+  </div>
+</section>
+
+<!-- ========== CONTACT ========== -->
+<section id="contact" class="section">
+  <div class="container narrow reveal">
+    <h2>Contact</h2>
+    <p>Je suis à la recherche d'un stage à Tunis ou à Ariana. Écrivez-moi ou appelez-moi, je réponds avec plaisir.</p>
+    <ul class="contacts">
+      <li><span>Email</span><a href="mailto:fedibeniamor18@gmail.com">fedibeniamor18@gmail.com</a></li>
+      <li><span>Téléphone</span><a href="tel:+21625577055">+216 25 577 055</a></li>
+    </ul>
+    <div class="actions">
+      <a href="mailto:fedibeniamor18@gmail.com?subject=Proposition%20de%20stage" class="btn">Me contacter</a>
+      <a href="CV__Fedi_Beni_Amor.pdf" class="btn btn-outline" download="CV-Fedi-Beni-Amor.pdf">Télécharger mon CV</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">© <span id="year"></span> Fedi Beni Amor. Tous droits réservés.</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
